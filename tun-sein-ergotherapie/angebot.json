@@ -1,0 +1,42 @@
+{
+  "kunde": "Tun & Sein",
+  "button": "Umfang & Preise",
+  "vorzeile": "Euer Angebot",
+  "titel": "Stellenseite für Tun & Sein",
+  "loesungen": [
+    "Eigene Stellenseite „Karriere“ im Design eurer Website, mit euren Texten und Fotos",
+    "Eckdaten auf einen Blick: Vergütung, Umfang, Beginn, Vertrag, Urlaub",
+    "Bewerbungsformular mit Datei-Upload, ein klassisches Anschreiben ist nicht nötig",
+    "Jede Bewerbung landet als eigener Ordner in eurem Google Drive, dazu eine E-Mail an info@",
+    "Automatische Löschung der Bewerbungen nach 6 Monaten, Spamschutz inklusive",
+    "Google for Jobs: Stellendaten für die Google-Jobsuche, Sitemap, Prüfung in der Search Console",
+    "Dezenter Hinweis „Wir stellen ein“ auf der Startseite und auf der Seite Praxis & Team",
+    "Link „Karriere“ im Footer aller Seiten",
+    "Abschnitt zum Bewerbungsverfahren in der Datenschutzerklärung (technischer Einbau, Text prüft ihr)",
+    "Ist die Stelle besetzt: Stelle und Hinweise offline nehmen, die erste Änderung ist inklusive"
+  ],
+  "preise": [
+    {
+      "name": "Stellenseite inkl. SEO & Google for Jobs",
+      "preis": "200 €",
+      "hinweis": "einmalig · Freundschaftspreis statt 400 €"
+    },
+    {
+      "name": "Bewerbungsformular mit Google Workspace",
+      "preis": "220 €",
+      "hinweis": "einmalig · Freundschaftspreis statt 400 € · keine laufenden Kosten"
+    },
+    {
+      "name": "Umzug der Website zu Cloudflare",
+      "preis": "150 €",
+      "hinweis": "einmalig · Vorschau-Link vor jeder Änderung",
+      "optional": true
+    },
+    {
+      "name": "Kombi-Vorteil",
+      "preis": "−30 €",
+      "hinweis": "bei Stellenseite mit Workspace-Formular und Umzug zusammen"
+    }
+  ],
+  "fussnote": "Gemäß § 19 UStG wird keine Umsatzsteuer berechnet. Spätere Änderungen an der Stellenseite: 40 € pauschal, die erste ist inklusive. Verbindlich sind die Angebote AN-2026-001 und AN-2026-003."
+}
