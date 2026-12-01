@@ -673,3 +673,20 @@
     .checkliste{grid-template-columns:1fr;}
     .checkliste label:nth-last-child(2){border-bottom:1px solid var(--cream-deep);}
   }
+
+  /* ---------- HINWEIS STELLENSEITE (STARTSEITE, TEAM) ---------- */
+  .job-hinweis{
+    display:flex; align-items:center; gap:18px; flex-wrap:wrap;
+    max-width:760px; margin:36px auto 0; padding:16px 22px;
+    border:1px solid rgba(61,77,34,.15); border-radius:8px;
+    text-decoration:none; color:var(--ink); background:var(--cream);
+    transition:border-color .18s ease;
+  }
+  .job-hinweis:hover{border-color:var(--clay);}
+  .job-hinweis-label{
+    text-transform:uppercase; letter-spacing:.12em; font-size:.7rem; font-weight:700; color:var(--clay-deep);
+  }
+  .job-hinweis-text{font-family:'Fraunces',serif; font-size:1.05rem; flex:1; min-width:220px;}
+  .job-hinweis-link{font-weight:700; font-size:.9rem; white-space:nowrap;}
+  .job-hinweis-link .arrow{display:inline-block; transition:transform .18s ease;}
+  .job-hinweis:hover .job-hinweis-link .arrow{transform:translateX(4px);}
