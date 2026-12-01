@@ -7,7 +7,7 @@
   "punkteTitel": "Das ist umgesetzt",
   "loesungen": [
     "Eigene Seite „Karriere“ im Design eurer Website, mit euren Texten und Fotos",
-    "Eckdaten auf einen Blick: Vergütung, Umfang, Beginn, Vertrag, Urlaub",
+    "Zwei Varianten zum Vergleich: Eckdaten gleich oben (A) oder erst Praxis und Team kennenlernen (B)",
     "Bewerbungsformular mit Datei-Upload, ein klassisches Anschreiben ist nicht nötig",
     "Jede Bewerbung landet als eigener Ordner in eurem Google Drive, dazu eine E-Mail an info@",
     "Automatische Eingangsbestätigung per E-Mail an jede:n Bewerber:in",
@@ -19,12 +19,15 @@
   ],
   "pruefenTitel": "Bitte schaut kurz drauf",
   "pruefen": [
+    "Welche Variante gefällt euch besser, A oder B?",
     "Passen die Texte so? Ich habe sie leicht gekürzt und doppelte Punkte zusammengefasst",
     "Urlaub bei Teilzeit: Gelten die 30 Tage bei weniger Arbeitstagen anteilig?",
     "Fortbildung: Gibt es ein festes Budget oder Fortbildungstage, die wir nennen können?",
+    "Neurofeedback: Können neue Kolleg:innen bei euch eingearbeitet oder weitergebildet werden? Das wäre ein echtes Alleinstellungsmerkmal",
     "Sind Berufseinsteiger:innen willkommen? Dann schreiben wir das ausdrücklich dazu",
     "Gibt es konkrete Zusatzleistungen (z. B. Jobrad, Deutschlandticket)?",
-    "Datenschutz: Bitte den neuen Abschnitt zu Bewerbungen inhaltlich prüfen"
+    "Datenschutz: Bitte den neuen Abschnitt zu Bewerbungen inhaltlich prüfen",
+    "Variante B: Passen die drei Punkte unter „Was uns besonders macht“? Ich habe sie aus euren Texten formuliert"
   ],
   "fussnote": ""
 }
