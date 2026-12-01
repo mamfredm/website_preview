@@ -674,19 +674,20 @@
     .checkliste label:nth-last-child(2){border-bottom:1px solid var(--cream-deep);}
   }
 
-  /* ---------- HINWEIS STELLENSEITE (STARTSEITE, TEAM) ---------- */
-  .job-hinweis{
-    display:flex; align-items:center; gap:18px; flex-wrap:wrap;
-    max-width:760px; margin:36px auto 0; padding:16px 22px;
-    border:1px solid rgba(61,77,34,.15); border-radius:8px;
-    text-decoration:none; color:var(--ink); background:var(--cream);
-    transition:border-color .18s ease;
+  /* ---------- HINWEIS STELLENSEITE (STARTSEITE + PRAXIS & TEAM) ---------- */
+  .job-karte{
+    margin-top:36px; background:var(--cream); border-radius:24px; padding:40px 44px;
+    display:grid; grid-template-columns:1fr auto; gap:32px; align-items:center;
   }
-  .job-hinweis:hover{border-color:var(--clay);}
-  .job-hinweis-label{
-    text-transform:uppercase; letter-spacing:.12em; font-size:.7rem; font-weight:700; color:var(--clay-deep);
+  .team .job-karte{background:var(--cream);}
+  .job-karte .eyebrow{margin-bottom:.6em;}
+  .job-karte h3{font-size:1.7rem; margin-bottom:.3em;}
+  .job-karte p{margin:0; color:var(--ink-soft); max-width:56ch;}
+  .job-karte-fakten{
+    display:flex; flex-wrap:wrap; gap:6px 22px; list-style:none; padding:0; margin:14px 0 0;
+    font-size:.88rem; font-weight:700; color:var(--clay-deep);
   }
-  .job-hinweis-text{font-family:'Fraunces',serif; font-size:1.05rem; flex:1; min-width:220px;}
-  .job-hinweis-link{font-weight:700; font-size:.9rem; white-space:nowrap;}
-  .job-hinweis-link .arrow{display:inline-block; transition:transform .18s ease;}
-  .job-hinweis:hover .job-hinweis-link .arrow{transform:translateX(4px);}
+  @media (max-width:900px){
+    .job-karte{grid-template-columns:1fr; gap:24px; padding:32px 26px;}
+    .job-karte .btn{justify-self:start;}
+  }
