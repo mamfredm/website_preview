@@ -262,29 +262,6 @@
               <input id="b-telefon" type="tel" name="telefon" autocomplete="tel">
             </div>
             <div>
-              <label for="b-erfahrung">Berufserfahrung</label>
-              <select id="b-erfahrung" name="erfahrung">
-                <option value="">Bitte wählen</option>
-                <option>Berufseinstieg</option>
-                <option>Unter 2 Jahre</option>
-                <option>2 bis 5 Jahre</option>
-                <option>Mehr als 5 Jahre</option>
-              </select>
-            </div>
-          </div>
-          <div class="form-row">
-            <div>
-              <label for="b-stunden">Gewünschte Wochenstunden</label>
-              <select id="b-stunden" name="stunden">
-                <option value="">Bitte wählen</option>
-                <option>20 bis 25 Stunden</option>
-                <option>26 bis 30 Stunden</option>
-                <option>31 bis 35 Stunden</option>
-                <option>36 bis 40 Stunden</option>
-                <option>Noch offen</option>
-              </select>
-            </div>
-            <div>
               <label for="b-start">Frühester Start</label>
               <select id="b-start" name="start">
                 <option value="">Bitte wählen</option>
@@ -297,16 +274,37 @@
           </div>
 
           <fieldset>
+            <legend>Gewünschte Wochenstunden</legend>
+            <div class="seg">
+              <label><input type="radio" name="stunden" value="20 bis 25 Stunden"><span>20–25</span></label>
+              <label><input type="radio" name="stunden" value="26 bis 30 Stunden"><span>26–30</span></label>
+              <label><input type="radio" name="stunden" value="31 bis 35 Stunden"><span>31–35</span></label>
+              <label><input type="radio" name="stunden" value="36 bis 40 Stunden"><span>36–40</span></label>
+              <label><input type="radio" name="stunden" value="Noch offen"><span>Offen</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Berufserfahrung</legend>
+            <div class="seg">
+              <label><input type="radio" name="erfahrung" value="Berufseinstieg"><span>Einstieg</span></label>
+              <label><input type="radio" name="erfahrung" value="Unter 2 Jahre"><span>unter 2 J.</span></label>
+              <label><input type="radio" name="erfahrung" value="2 bis 5 Jahre"><span>2–5 J.</span></label>
+              <label><input type="radio" name="erfahrung" value="Mehr als 5 Jahre"><span>über 5 J.</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
             <legend>Fachbereiche, die dich interessieren <small>(Mehrfachauswahl)</small></legend>
-            <div class="chips">
-              <label class="chip"><input type="checkbox" name="fachbereiche" value="Psychiatrie"><span>Psychiatrie</span></label>
-              <label class="chip"><input type="checkbox" name="fachbereiche" value="Neurologie"><span>Neurologie</span></label>
-              <label class="chip"><input type="checkbox" name="fachbereiche" value="Orthopädie"><span>Orthopädie</span></label>
-              <label class="chip"><input type="checkbox" name="fachbereiche" value="Handtherapie"><span>Handtherapie</span></label>
-              <label class="chip"><input type="checkbox" name="fachbereiche" value="Hirnleistungstraining"><span>Hirnleistungstraining</span></label>
-              <label class="chip"><input type="checkbox" name="fachbereiche" value="Neurofeedback"><span>Neurofeedback</span></label>
-              <label class="chip"><input type="checkbox" name="fachbereiche" value="Pädiatrie"><span>Pädiatrie</span></label>
-              <label class="chip"><input type="checkbox" name="fachbereiche" value="Geriatrie"><span>Geriatrie</span></label>
+            <div class="checkliste">
+              <label><input type="checkbox" name="fachbereiche" value="Psychiatrie">Psychiatrie</label>
+              <label><input type="checkbox" name="fachbereiche" value="Neurologie">Neurologie</label>
+              <label><input type="checkbox" name="fachbereiche" value="Orthopädie">Orthopädie</label>
+              <label><input type="checkbox" name="fachbereiche" value="Handtherapie">Handtherapie</label>
+              <label><input type="checkbox" name="fachbereiche" value="Neurofeedback">Neurofeedback</label>
+              <label><input type="checkbox" name="fachbereiche" value="Hirnleistungstraining">Hirnleistungstraining</label>
+              <label><input type="checkbox" name="fachbereiche" value="Pädiatrie">Pädiatrie</label>
+              <label><input type="checkbox" name="fachbereiche" value="Geriatrie">Geriatrie</label>
             </div>
           </fieldset>
 

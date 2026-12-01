@@ -583,16 +583,6 @@
   legend{font-size:.85rem; font-weight:700; color:var(--ink-soft); margin-bottom:8px; padding:0;}
   legend small, label small{font-weight:400; color:var(--ink-soft); opacity:.8;}
   .pflicht{color:var(--clay-deep);}
-  .chips{display:flex; flex-wrap:wrap; gap:8px;}
-  .chip{position:relative; margin:0; font-weight:600; font-size:.88rem;}
-  .chip input{position:absolute; opacity:0; width:1px; height:1px;}
-  .chip span{
-    display:inline-block; padding:8px 14px; border-radius:100px; cursor:pointer;
-    border:1.5px solid var(--sage-pale); background:var(--white); color:var(--ink-soft);
-    transition:background .15s ease, border-color .15s ease, color .15s ease;
-  }
-  .chip input:checked + span{background:var(--ink); border-color:var(--ink); color:var(--cream);}
-  .chip input:focus-visible + span{outline:2px solid var(--clay); outline-offset:2px;}
   .bewerbung-box input, .bewerbung-box textarea, .bewerbung-box select{background:var(--white);}
 
   .dropzone{
@@ -632,3 +622,54 @@
   }
   .dropzone .hinweis{font-weight:400;}
   .bewerbung-box .consent{font-weight:400;}
+
+  /* Bewerbungsformular: Auswahlfelder, Checkliste, eckigere Felder */
+  .bewerbung-box{--r:8px;}
+  .bewerbung-box input:not([type=checkbox]):not([type=radio]),
+  .bewerbung-box select, .bewerbung-box textarea{border-radius:var(--r);}
+  .bewerbung-box select{
+    appearance:none; -webkit-appearance:none; padding-right:42px;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%233D4D22' stroke-width='1.6' fill='none'/%3E%3C/svg%3E");
+    background-repeat:no-repeat; background-position:right 16px center;
+  }
+  .seg{
+    display:grid; grid-auto-flow:column; grid-auto-columns:1fr;
+    border:1.5px solid var(--sage-pale); border-radius:var(--r); overflow:hidden; background:var(--white);
+  }
+  .seg label{margin:0; position:relative; cursor:pointer; border-left:1.5px solid var(--sage-pale);}
+  .seg label:first-child{border-left:none;}
+  .seg input{position:absolute; opacity:0; width:1px; height:1px;}
+  .seg span{
+    display:block; text-align:center; padding:12px 4px; white-space:nowrap;
+    font-weight:600; font-size:.86rem; color:var(--ink-soft); transition:background .15s ease, color .15s ease;
+  }
+  .seg label:hover span{background:var(--cream);}
+  .seg input:checked + span{background:var(--ink); color:var(--cream);}
+  .seg input:focus-visible + span{outline:2px solid var(--clay); outline-offset:-4px;}
+  .checkliste{
+    display:grid; grid-template-columns:1fr 1fr; gap:0 24px;
+    background:var(--white); border:1.5px solid var(--sage-pale); border-radius:var(--r); padding:4px 16px;
+  }
+  .checkliste label{
+    display:flex; align-items:center; gap:10px; margin:0; padding:11px 0; cursor:pointer;
+    font-weight:500; font-size:.92rem; color:var(--ink); border-bottom:1px solid var(--cream-deep);
+  }
+  .checkliste label:nth-last-child(-n+2){border-bottom:none;}
+  .bewerbung-box input[type=checkbox]{
+    appearance:none; -webkit-appearance:none; width:18px; height:18px; padding:0; margin:0; flex:none;
+    border:1.5px solid var(--sage); border-radius:4px; background:var(--white);
+    display:grid; place-content:center; cursor:pointer;
+  }
+  .bewerbung-box input[type=checkbox]:checked{background:var(--ink); border-color:var(--ink);}
+  .bewerbung-box input[type=checkbox]:checked::after{
+    content:''; width:9px; height:5px; border:2px solid var(--cream); border-top:0; border-right:0;
+    transform:rotate(-45deg) translate(1px,-1px);
+  }
+  .bewerbung-box input[type=checkbox]:focus-visible{outline:2px solid var(--clay); outline-offset:2px;}
+  .bewerbung-box .consent input[type=checkbox]{margin-top:2px;}
+  .bewerbung-box .dropzone, .bewerbung-box .dateiliste li{border-radius:var(--r);}
+  @media (max-width:560px){
+    .seg span{font-size:.8rem; padding:12px 2px;}
+    .checkliste{grid-template-columns:1fr;}
+    .checkliste label:nth-last-child(2){border-bottom:1px solid var(--cream-deep);}
+  }
