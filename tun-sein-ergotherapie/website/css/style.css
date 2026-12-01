@@ -699,3 +699,7 @@
   .nf-block-image picture{display:block; height:100%;}
   .benefits.benefits-2{grid-template-columns:1fr 1fr;}
   @media (max-width:560px){ .benefits.benefits-2{grid-template-columns:1fr;} }
+  /* Button oben rechts auf der Stellenseite: Desktop „Jetzt bewerben“, Handy „Bewerben“ */
+  .nav-cta{white-space:nowrap;}
+  .cta-mobil{display:none;}
+  @media (max-width:560px){ .cta-desktop{display:none;} .cta-mobil{display:inline;} }
