@@ -512,14 +512,23 @@
   .job-hero h1{font-size:clamp(2.1rem,4.4vw,3.5rem); font-weight:400;}
   .job-hero .lead{font-size:1.15rem; color:var(--ink-soft); max-width:52ch; margin:0 auto;}
   .job-facts{
-    display:flex; flex-wrap:wrap; justify-content:center; gap:10px;
-    list-style:none; padding:0; margin:28px 0 0;
+    display:grid; grid-template-columns:repeat(5,1fr);
+    list-style:none; margin:34px 0 0; padding:18px 0;
+    width:min(980px, calc(100vw - 56px)); position:relative; left:50%; transform:translateX(-50%);
+    border-top:1px solid rgba(61,77,34,.15); border-bottom:1px solid rgba(61,77,34,.15);
   }
-  .job-facts li{
-    background:var(--white); border:1px solid rgba(61,77,34,.12);
-    border-radius:100px; padding:8px 16px; font-weight:700; font-size:.88rem; color:var(--ink);
+  .job-facts li{padding:2px 10px; border-left:1px solid rgba(61,77,34,.15);}
+  .job-facts li:first-child{border-left:none;}
+  .job-facts small{
+    display:block; text-transform:uppercase; letter-spacing:.12em;
+    font-size:.68rem; font-weight:700; color:var(--clay-deep); margin-bottom:4px;
   }
-  .job-facts li.hl{background:var(--ink); color:var(--cream); border-color:var(--ink);}
+  .job-facts strong{font-family:'Fraunces',serif; font-weight:500; font-size:1.05rem; white-space:nowrap;}
+  @media (max-width:900px){
+    .job-facts{grid-template-columns:1fr 1fr; gap:14px 0; max-width:520px;}
+    .job-facts li:nth-child(odd){border-left:none;}
+    .job-facts li:last-child{grid-column:1 / -1;}
+  }
 
   .job-intro{background:var(--white);}
   .job-intro-grid{display:grid; grid-template-columns:1.1fr .9fr; gap:56px; align-items:center;}
