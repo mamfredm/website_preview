@@ -505,3 +505,121 @@
   /* ---------- TEAM – LINK ZUR TEAM & PRAXIS SEITE ---------- */
   .team-more{margin-top:44px; text-align:center;}
   .team-more .tile-link{display:inline-flex;}
+  /* ---------- STELLENSEITE (karriere.html) ---------- */
+  .job-hero{position:relative; overflow:hidden; padding:88px 0 96px; text-align:center;}
+  .job-hero .hero-bg{opacity:.35;}
+  .job-hero .wrap{position:relative; z-index:1; max-width:820px;}
+  .job-hero h1{font-size:clamp(2.1rem,4.4vw,3.5rem); font-weight:400;}
+  .job-hero .lead{font-size:1.15rem; color:var(--ink-soft); max-width:52ch; margin:0 auto;}
+  .job-facts{
+    display:flex; flex-wrap:wrap; justify-content:center; gap:10px;
+    list-style:none; padding:0; margin:28px 0 0;
+  }
+  .job-facts li{
+    background:var(--white); border:1px solid rgba(61,77,34,.12);
+    border-radius:100px; padding:8px 16px; font-weight:700; font-size:.88rem; color:var(--ink);
+  }
+  .job-facts li.hl{background:var(--ink); color:var(--cream); border-color:var(--ink);}
+
+  .job-intro{background:var(--white);}
+  .job-intro-grid{display:grid; grid-template-columns:1.1fr .9fr; gap:56px; align-items:center;}
+  .job-intro-text p{color:var(--ink-soft); font-size:1.04rem;}
+  .job-intro-text .signatur{font-family:'Fraunces',serif; font-style:italic; font-size:1.2rem; color:var(--ink);}
+  .job-founders{display:grid; grid-template-columns:1fr 1fr; gap:18px;}
+  .job-founders figure{margin:0;}
+  .job-founders .foto{aspect-ratio:3/4; border-radius:20px; overflow:hidden; background:var(--sage-pale);}
+  .job-founders img{width:100%; height:100%; object-fit:cover;}
+  .job-founders figcaption{margin-top:10px; font-weight:700; font-size:.9rem;}
+  .job-founders figcaption span{display:block; font-weight:400; color:var(--clay-deep); font-size:.82rem;}
+
+  .benefits{display:grid; grid-template-columns:repeat(3,1fr); gap:22px;}
+  .benefit{
+    background:var(--white); border-radius:18px; padding:28px 26px;
+    border-top:4px solid var(--sage);
+  }
+  .benefit:nth-child(3n+2){border-top-color:var(--clay);}
+  .benefit h3{font-size:1.15rem; margin-bottom:.4em;}
+  .benefit .zahl{
+    display:block; font-family:'Fraunces',serif; font-size:2rem; line-height:1.1;
+    color:var(--clay-deep); margin-bottom:6px;
+  }
+  .benefit p{font-size:.93rem; color:var(--ink-soft); margin:0;}
+
+  .job-profil{background:var(--white);}
+  .job-profil-grid{display:grid; grid-template-columns:1fr 1fr; gap:52px; align-items:start;}
+  .job-zitat blockquote{margin:0;}
+  .job-zitat{
+    background:var(--sage-pale); border-radius:24px; padding:40px 38px; margin:0;
+    font-family:'Fraunces',serif; font-style:italic; font-size:1.35rem; line-height:1.5; color:var(--ink);
+  }
+  .job-zitat figcaption{display:block; margin-top:16px; font-family:'Inter',sans-serif; font-style:normal; font-size:.88rem; font-weight:700; color:var(--clay-deep);}
+
+  .ablauf{display:grid; grid-template-columns:repeat(3,1fr); gap:22px; counter-reset:schritt; list-style:none; padding:0; margin:0;}
+  .ablauf li{background:var(--white); border-radius:18px; padding:28px 26px; position:relative;}
+  .ablauf li::before{
+    counter-increment:schritt; content:counter(schritt);
+    display:inline-flex; align-items:center; justify-content:center;
+    width:38px; height:38px; border-radius:50%; background:var(--ink); color:var(--cream);
+    font-weight:700; margin-bottom:14px;
+  }
+  .ablauf h3{font-size:1.1rem; margin-bottom:.35em;}
+  .ablauf p{font-size:.93rem; color:var(--ink-soft); margin:0;}
+
+  /* Bewerbungsformular */
+  .bewerbung{background:var(--white);}
+  .bewerbung-grid{display:grid; grid-template-columns:.8fr 1.2fr; gap:52px;}
+  .bewerbung-box{background:var(--cream); border-radius:24px; padding:40px 38px;}
+  .bewerbung-box h2{font-size:clamp(1.6rem,2.6vw,2.1rem);}
+  fieldset{border:none; margin:0; padding:0; min-width:0;}
+  legend{font-size:.85rem; font-weight:700; color:var(--ink-soft); margin-bottom:8px; padding:0;}
+  legend small, label small{font-weight:400; color:var(--ink-soft); opacity:.8;}
+  .pflicht{color:var(--clay-deep);}
+  .chips{display:flex; flex-wrap:wrap; gap:8px;}
+  .chip{position:relative; margin:0; font-weight:600; font-size:.88rem;}
+  .chip input{position:absolute; opacity:0; width:1px; height:1px;}
+  .chip span{
+    display:inline-block; padding:8px 14px; border-radius:100px; cursor:pointer;
+    border:1.5px solid var(--sage-pale); background:var(--white); color:var(--ink-soft);
+    transition:background .15s ease, border-color .15s ease, color .15s ease;
+  }
+  .chip input:checked + span{background:var(--ink); border-color:var(--ink); color:var(--cream);}
+  .chip input:focus-visible + span{outline:2px solid var(--clay); outline-offset:2px;}
+  .bewerbung-box input, .bewerbung-box textarea, .bewerbung-box select{background:var(--white);}
+
+  .dropzone{
+    border:2px dashed var(--sage-light); border-radius:16px; background:var(--white);
+    padding:28px 20px; text-align:center; cursor:pointer; color:var(--ink-soft);
+    transition:border-color .15s ease, background .15s ease;
+  }
+  .dropzone:hover, .dropzone.aktiv{border-color:var(--clay); background:#FBF6EE;}
+  .dropzone:focus-within{border-color:var(--clay);}
+  .dropzone strong{color:var(--ink); display:block; margin-bottom:4px;}
+  .dropzone .hinweis{font-size:.82rem;}
+  .dropzone input[type=file]{position:absolute; width:1px; height:1px; opacity:0;}
+  .dateiliste{list-style:none; padding:0; margin:10px 0 0; display:grid; gap:8px;}
+  .dateiliste li{
+    display:flex; align-items:center; gap:10px; background:var(--white);
+    border-radius:10px; padding:9px 12px; font-size:.88rem;
+  }
+  .dateiliste .dname{flex:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
+  .dateiliste .dgroesse{color:var(--ink-soft); font-size:.8rem;}
+  .dateiliste button{
+    border:none; background:none; cursor:pointer; color:var(--clay-deep);
+    font-size:1.2rem; line-height:1; padding:2px 6px;
+  }
+  .datei-summe{font-size:.8rem; color:var(--ink-soft); margin-top:6px;}
+  .datei-summe.zu-gross{color:var(--clay-deep); font-weight:700;}
+  .bewerbung-alt .block{margin-bottom:24px;}
+  .bewerbung-alt .label{font-weight:700; color:var(--clay-deep); font-size:.85rem; text-transform:uppercase; letter-spacing:.08em; margin-bottom:.4em;}
+  .bewerbung-alt p{color:var(--ink-soft);}
+
+  @media (max-width:900px){
+    .job-intro-grid, .job-profil-grid, .bewerbung-grid{grid-template-columns:1fr;}
+    .benefits, .ablauf{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:560px){
+    .benefits, .ablauf{grid-template-columns:1fr;}
+    .bewerbung-box{padding:28px 20px;}
+  }
+  .dropzone .hinweis{font-weight:400;}
+  .bewerbung-box .consent{font-weight:400;}
