@@ -139,7 +139,7 @@ document.addEventListener("DOMContentLoaded", function () {
       .then(function (response) { return response.json(); })
       .then(function (result) {
         if (result.result === "success") {
-          showFormStatus(form, "success", "Vielen Dank für deine Bewerbung! Wir haben sie erhalten und melden uns persönlich bei dir.");
+          showFormStatus(form, "success", "Vielen Dank für deine Bewerbung! Du bekommst gleich eine Bestätigung per E-Mail. Wir melden uns persönlich bei dir.");
           form.reset();
           dateien = [];
           zeichneListe();

@@ -3,12 +3,11 @@
  *
  * Läuft im Google Workspace der Praxis (als Web-App, "Ausführen als: Ich").
  * Pro Bewerbung: ein Ordner in "Bewerbungen" mit den Unterlagen und einer Übersicht,
- * dazu eine E-Mail an die Praxis. Ordner werden nach 6 Monaten automatisch gelöscht.
+ * dazu eine E-Mail an die Praxis und eine Eingangsbestätigung an die Person. Ordner werden nach 6 Monaten automatisch gelöscht.
  *
  * Einstellungen (Projekteinstellungen → Script-Eigenschaften):
  *   ORDNER_ID          ID des Drive-Ordners "Bewerbungen" (aus der Ordner-URL)
  *   BENACHRICHTIGUNG   E-Mail-Adresse der Praxis, z. B. info@tunundsein-ergotherapie.de
- *   BESTAETIGUNG       "ja", wenn Bewerber:innen eine kurze Eingangsbestätigung bekommen sollen
  */
 
 const MAX_DATEIEN = 10;
@@ -85,8 +84,8 @@ function doPost(e) {
       body: zeilen.join('\n') + '\n\nOrdner in Google Drive:\n' + ordner.getUrl()
     });
 
-    // Optionale Eingangsbestätigung
-    if ((props.getProperty('BESTAETIGUNG') || '').toLowerCase() === 'ja') {
+    // Eingangsbestätigung an die Bewerberin / den Bewerber
+    {
       MailApp.sendEmail({
         to: email,
         replyTo: props.getProperty('BENACHRICHTIGUNG'),

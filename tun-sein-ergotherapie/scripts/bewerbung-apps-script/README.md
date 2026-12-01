@@ -12,7 +12,6 @@ Läuft im Google Workspace der Praxis, nicht in Max' Konto.
 3. Projekteinstellungen (Zahnrad) → **Script-Eigenschaften** hinzufügen:
    - `ORDNER_ID` = ID aus Schritt 1
    - `BENACHRICHTIGUNG` = `info@tunundsein-ergotherapie.de`
-   - `BESTAETIGUNG` = `ja` (oder weglassen, dann keine Eingangsbestätigung)
 4. Im Editor die Funktion **`einrichten`** auswählen → Ausführen → Berechtigungen erlauben.
    Im Protokoll muss „Ordner gefunden: Bewerbungen“ stehen.
 5. **Bereitstellen → Neue Bereitstellung → Web-App**
@@ -31,6 +30,7 @@ Version: Neue Version**. Nur so bleibt die URL gleich.
 
 - Pro Bewerbung ein Ordner `JJJJ-MM-TT HH-MM – Name` mit den Dateien und einer `Übersicht.txt`
 - E-Mail an die Praxis mit allen Angaben und Link zum Ordner („Antworten“ geht direkt an die Person)
+- Automatische Eingangsbestätigung an die Person (Absendername „Tun & Sein – Praxis für Ergotherapie“, Antworten gehen an info@)
 - Täglich um 3 Uhr werden Ordner gelöscht, die älter als 6 Monate sind (Papierkorb, nach 30 Tagen endgültig).
   **Wer eingestellt wird: Ordner vorher aus „Bewerbungen“ herausverschieben.**
 - Grenzen: max. 10 Dateien, zusammen 10 MB, PDF/Word/Fotos; max. 20 Einsendungen pro Stunde
