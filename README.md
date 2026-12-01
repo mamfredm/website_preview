@@ -108,6 +108,9 @@ Panel mit den maßgeschneiderten Punkten und Preisen aus `/<kunde>/angebot.json`
 
 - **Inhalt pflegen:** `angebot.json` im Kundenordner bearbeiten
   (`loesungen` = Liste, `preise` = Name, Preis, Hinweis, optional `"optional": true`).
+- **Ohne Preise (Abstimmung mit Bestandskunden):** `preise` weglassen, `"fussnote": ""` setzen.
+  Optional: `punkteTitel` (Überschrift der Liste), `pruefen` + `pruefenTitel` (zweite Liste,
+  z. B. offene Fragen), `betreff` (Betreff der Mail an Max). Beispiel: `tun-sein-ergotherapie/angebot.json`.
 - **Einbinden:** In `website/index.html` vor `</body>`:
   `<script src="/assets/info-button.js" defer></script>`
   (in der Vorlage `muster` schon drin).

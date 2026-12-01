@@ -28,7 +28,7 @@
       })
       .then(function (a) {
         // Nur echte Angebots-Objekte durchlassen, sonst lieber kein Button als „Für undefined"
-        if (!a || typeof a !== 'object' || !(a.titel || a.kunde || a.preise)) throw 0;
+        if (!a || typeof a !== 'object' || !(a.titel || a.kunde || a.preise || a.loesungen)) throw 0;
         return a;
       });
   };
@@ -62,7 +62,11 @@
         '<span class="pb">' + esc(p.preis) + '</span></div>' +
         (p.hinweis ? '<div class="ph">' + esc(p.hinweis) + '</div>' : '') + '</li>';
     }).join('');
-    var betreff = encodeURIComponent('Website für ' + (a.kunde || 'mein Unternehmen'));
+    var betreff = encodeURIComponent(a.betreff || ('Website für ' + (a.kunde || 'mein Unternehmen')));
+    // Optionale zweite Liste, z. B. offene Fragen an den Kunden
+    var pruefen = (a.pruefen || []).map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('');
+    // "fussnote": "" blendet die Fußnote aus; ohne Preise entfällt auch der Preis-Link
+    var fussnote = ('fussnote' in a) ? a.fussnote : 'Alle Preise zzgl. gesetzlicher Umsatzsteuer, soweit sie anfällt.';
 
     root.innerHTML =
       '<style>' +
@@ -87,6 +91,8 @@
       'h3{font-size:13px;color:#b9b3a3;font-weight:600;letter-spacing:.04em;text-transform:uppercase;margin:16px 0 8px}' +
       'ul{list-style:none}' +
       '.lo li{position:relative;padding:5px 0 5px 24px;font-size:14.5px;line-height:1.45}' +
+      '.fr li{position:relative;padding:5px 0 5px 24px;font-size:14.5px;line-height:1.45}' +
+      '.fr li::before{content:"?";position:absolute;left:1px;top:5px;width:16px;height:16px;border-radius:50%;border:1.5px solid #fcba01;color:#fcba01;font-size:11px;font-weight:700;line-height:14px;text-align:center}' +
       '.lo li::before{content:"";position:absolute;left:2px;top:11px;width:12px;height:7px;border-left:2.5px solid #fcba01;border-bottom:2.5px solid #fcba01;transform:rotate(-45deg)}' +
       '.preis{padding:10px 0;border-top:1px solid #2c2a22}' +
       '.pz{display:flex;justify-content:space-between;gap:12px;align-items:baseline}' +
@@ -108,14 +114,15 @@
           '<div class="kopf"><div class="vz">' + esc(a.vorzeile || 'Dein Angebot') + '</div>' +
           '<button class="zu" type="button" aria-label="Schließen">×</button></div>' +
           '<h2 id="t" tabindex="-1">' + esc(a.titel || (a.kunde ? 'Für ' + a.kunde : 'Dein Angebot')) + '</h2>' +
-          (punkte ? '<h3>Das steckt drin</h3><ul class="lo">' + punkte + '</ul>' : '') +
+          (punkte ? '<h3>' + esc(a.punkteTitel || 'Das steckt drin') + '</h3><ul class="lo">' + punkte + '</ul>' : '') +
+          (pruefen ? '<h3>' + esc(a.pruefenTitel || 'Bitte prüfen') + '</h3><ul class="fr">' + pruefen + '</ul>' : '') +
           (preise ? '<h3>Preise</h3><ul>' + preise + '</ul>' : '') +
-          '<p class="fuss">' + esc(a.fussnote || 'Alle Preise zzgl. gesetzlicher Umsatzsteuer, soweit sie anfällt.') + '</p>' +
+          (fussnote ? '<p class="fuss">' + esc(fussnote) + '</p>' : '') +
           '<div class="cta">' +
             '<a class="a1" href="mailto:hello@click-capybara.com?subject=' + betreff + '">Max schreiben</a>' +
             '<a class="a2" href="/' + encodeURIComponent(kunde) + '/kontakt.vcf">Kontakt speichern</a>' +
           '</div>' +
-          '<a class="mehr" href="https://click-capybara.com/preise" target="_blank" rel="noopener">Alle Preise auf click-capybara.com<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)"> (neuer Tab)</span></a>' +
+          (preise ? '<a class="mehr" href="https://click-capybara.com/preise" target="_blank" rel="noopener">Alle Preise auf click-capybara.com<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)"> (neuer Tab)</span></a>' : '') +
         '</div>' +
         '<button class="knopf" type="button" aria-expanded="false" aria-controls="p">' +
           '<span class="logo" aria-hidden="true"><img src="/assets/logo.svg" alt=""></span>' +
