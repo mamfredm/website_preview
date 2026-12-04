@@ -108,6 +108,9 @@ Panel mit den maßgeschneiderten Punkten und Preisen aus `/<kunde>/angebot.json`
 
 - **Inhalt pflegen:** `angebot.json` im Kundenordner bearbeiten
   (`loesungen` = Liste, `preise` = Name, Preis, Hinweis, optional `"optional": true`).
+- **Angebot angenommen:** Den Angebots-Knopf auf `class="knopf knopf-erledigt"` umstellen, Text „Angebot angenommen“,
+  rechts `<span class="haken" aria-hidden="true">✓</span>` statt des Pfeils. Die Vorschau wird dann zum `knopf-haupt`
+  (Beispiel: `tun-sein-ergotherapie/index.html`).
 - **Ohne Preise (Abstimmung mit Bestandskunden):** `preise` weglassen, `"fussnote": ""` setzen.
   Optional: `punkteTitel` (Überschrift der Liste), `pruefen` + `pruefenTitel` (zweite Liste,
   z. B. offene Fragen), `betreff` (Betreff der Mail an Max). Beispiel: `tun-sein-ergotherapie/angebot.json`.
