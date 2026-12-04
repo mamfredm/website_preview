@@ -136,6 +136,20 @@ h1 .name { color: var(--gelb); }
 }
 .knopf-neben:hover { background: #222; }
 
+/* Angebot angenommen: dunkler Knopf mit gelbem Haken (vor dem Hauptknopf einsetzen) */
+.knopf-erledigt {
+  background: var(--flaeche);
+  color: var(--text);
+  border: 1px solid rgba(252, 186, 1, 0.45);
+}
+.knopf-erledigt:hover { background: #222; }
+.knopf-erledigt .haken {
+  display: inline-flex; align-items: center; justify-content: center; flex: none;
+  width: 30px; height: 30px; border-radius: 50%;
+  background: var(--gelb); color: #111; font-size: 1rem;
+}
+.knopf-erledigt + .knopf-haupt { margin-top: 12px; }
+
 .leiser-link {
   display: inline-block;
   margin-top: 26px;
