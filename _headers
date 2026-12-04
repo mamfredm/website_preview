@@ -14,3 +14,8 @@
   Content-Type: text/vcard; charset=utf-8
   Content-Disposition: inline; filename="Max-Mueller-Click-Capybara.vcf"
   Cache-Control: public, max-age=3600
+
+# Stylesheet und Skripte bei jedem Aufruf kurz prüfen lassen (ETag, kostet kaum etwas).
+# Sonst zeigen Handys nach Änderungen tagelang das alte Design.
+/assets/*
+  Cache-Control: public, max-age=0, must-revalidate
