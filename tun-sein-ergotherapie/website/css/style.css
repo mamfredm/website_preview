@@ -692,10 +692,6 @@
     .job-karte .btn{justify-self:start;}
   }
 
-  /* Variante B: Besonderheiten + Eckdaten im Angebots-Abschnitt */
-  .besonders{display:grid; gap:20px; margin-top:8px;}
-  .besonders h3{font-size:1.15rem; margin-bottom:.25em;}
-  .besonders p{margin:0;}
   .nf-block-image picture{display:block; height:100%;}
   .benefits.benefits-2{grid-template-columns:1fr 1fr;}
   @media (max-width:560px){ .benefits.benefits-2{grid-template-columns:1fr;} }
@@ -703,3 +699,8 @@
   .nav-cta{white-space:nowrap;}
   .cta-mobil{display:none;}
   @media (max-width:560px){ .cta-desktop{display:none;} .cta-mobil{display:inline;} }
+  /* Kasten „Und was ist dir wichtig?“ mit Spalte „Mögliche Benefits“ */
+  .benefits-box{display:grid; grid-template-columns:1.2fr 1fr; gap:24px 56px; align-items:start;}
+  .benefits-box p{color:var(--sage-pale); max-width:52ch; margin:0;}
+  .benefits-box .rezept-list{grid-template-columns:1fr; gap:10px; margin-top:12px;}
+  @media (max-width:760px){ .benefits-box{grid-template-columns:1fr;} }
